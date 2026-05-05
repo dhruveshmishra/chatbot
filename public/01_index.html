@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="01_style.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>MyBot</h2>
+            <button class="new-chat">+ New Chat</button>
+            <ul class="chat-list"></ul>
+        </aside>
+
+        <!-- Main Chat -->
+        <main class="chat-area">
+            
+            <div class="messages" id="messages">
+                
+            </div>
+
+            <!-- Input Box -->
+            <div class="input-area">
+            <input type="text" id="input" placeholder="Type a message..." />
+            <button id="sendBtn">Send</button>
+            </div>
+
+        </main>
+
+    </div>
+
+        <script src="01_script.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</body>
+</html>
